@@ -8,7 +8,7 @@ Welcome to the net.peeweek.vfxgraph-extras wiki!
   - [Custom Block]()
   - [Output Camera Blocks/Operators]()
   - [Globals]()
-- ** Other Runtime Features**
+- **Other Runtime Features**
   - [Volume Mixer]()
 
 # Editor-only Features
