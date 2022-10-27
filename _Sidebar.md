@@ -1,2 +1,2 @@
-[VFX Graph Extras](Home)
-[HOW TOs](HowTo)
+- [VFX Graph Extras](Home)
+- [HOW TOs](HowTo)
