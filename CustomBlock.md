@@ -6,7 +6,7 @@ The custom block enables writing custom HLSL/Compute code and use it in the grap
 
 The block can be added (by default) on all GPU-compatible contexts (initialize/update/output), for both particle, and particle strips.
 
-The block can be configured using its own inspector.
+The block can be configured using its own inspector. Once satisfied with your modifications, use the **Apply** Burton at the bottom.
 
 ![image](https://user-images.githubusercontent.com/4037271/198274784-a44fb55d-5841-410b-9569-75b78a38d927.png)
 
