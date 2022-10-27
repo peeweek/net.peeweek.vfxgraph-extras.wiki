@@ -27,6 +27,11 @@ Non-writable values will have changes on their value discarded, while Non-Readab
 - **Use Delta Time** makes available the `float deltaTime` value to be read in the block
 - **Use Random** makes available the `RAND` and `RAND3` macro values to be read in the block
 
+**Source code** : in this textfield, you enter the HLSL code for tour block.  
+
+In order to apply all the changes, use the **Apply** Button.
+
+
 ## Syntax
 
 The general Syntax is the same as HLSL/Compute, however some values can be accessed/fetched using VFXGraph HLSL API.
