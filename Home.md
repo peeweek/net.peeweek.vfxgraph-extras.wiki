@@ -1,1 +1,20 @@
 Welcome to the net.peeweek.vfxgraph-extras wiki!
+
+**VFX Graph Extras** is an open-source package that extends functionality of Unity's [VFX Graph](https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@12.1/manual/index.html). It is not an official package, so it's not supported nor endorsed by Unity Technologies.
+
+
+# Runtime/Graph Features
+- **Blocks and Features**
+  - [Custom Block](CustomBlock)
+  - [Output Camera Blocks/Operators](OutputCamera)
+  - [Globals](Globals)
+- **Other Runtime Features**
+  - [Volume Mixer](VolumeMixer)
+
+# Editor-only Features
+- [VFX Graph Extension](VFXGraphExtension)
+  - [Asset/System Templates](AssetSystemTemplates)
+  - [Graph Debug Stats](GraphDebugStats)
+  - [Navigator](Navigator)
+- [Advanced Event Tester](AdvancedEventTester)
+- [VFXGraph Scene Debug Window](VFXGraphSceneDebug)
