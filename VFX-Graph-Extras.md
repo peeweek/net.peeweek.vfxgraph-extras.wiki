@@ -5,16 +5,16 @@ Welcome to the net.peeweek.vfxgraph-extras wiki!
 
 # Runtime/Graph Features
 - **Blocks and Features**
-  - [Custom Block]()
-  - [Output Camera Blocks/Operators]()
-  - [Globals]()
+  - [Custom Block](CustomBlock)
+  - [Output Camera Blocks/Operators](OutputCamera)
+  - [Globals](Globals)
 - **Other Runtime Features**
-  - [Volume Mixer]()
+  - [Volume Mixer](VolumeMixer)
 
 # Editor-only Features
-- [VFX Graph Extension]()
-  - [Asset/System Templates]()
-  - [Graph Debug Stats]()
-  - [Navigator]()
-- [Advanced Event Tester]()
-- [VFXGraph Scene Debug Window]()
+- [VFX Graph Extension](VFXGraphExtension)
+  - [Asset/System Templates](AssetSystemTemplates)
+  - [Graph Debug Stats](GraphDebugStats)
+  - [Navigator](Navigator)
+- [Advanced Event Tester](AdvancedEventTester)
+- [VFXGraph Scene Debug Window](VFXGraphSceneDebug)
