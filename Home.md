@@ -8,7 +8,7 @@ Welcome to the net.peeweek.vfxgraph-extras wiki!
   - [Custom Block](CustomBlock)
   - [Output Camera Blocks/Operators](OutputCamera)
   - [Globals](Globals)
-  - [Multiplex Spawn Blocks] (MultiplexSpawn)
+  - [Multiplex Spawn Blocks](MultiplexSpawn)
 - **Other Runtime Features**
   - [Volume Mixer](VolumeMixer)
 
