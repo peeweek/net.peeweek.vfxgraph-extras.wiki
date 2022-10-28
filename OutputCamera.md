@@ -76,7 +76,7 @@ The **Ratio Correct (Width)** mode scales the axis as follows:
 
 ### 4 - Ratio Correct (Auto)
 
-The **Ratio Correct (Auto)** chooses automatically between Ratio Correct Width and Height based on screen ratio, so the shorter axis (between witdth, and height) is chosen.
+The **Ratio Correct (Auto)** chooses automatically between Ratio Correct Width and Height based on screen ratio, so the longer axis (between witdth, and height) is chosen.
 
 ![sspos-ratiocorrect-auto](https://user-images.githubusercontent.com/4037271/198530091-1f96e5c3-d692-4e92-8df8-4196ca1119d0.gif)
 
