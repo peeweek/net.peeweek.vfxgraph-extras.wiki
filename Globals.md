@@ -1,12 +1,32 @@
 # Globals
 
-The globals feature enable users to define global data structures that contain global data from your application, for example, the player position. These data become available in VFX Graphs without requiring to bind the values individually at the component level. 
-
-In order to define values, you need to create a VFX Globals definition asset, where you will reference an HLSL include (that you can generate/update as well using the inspector menu), and declare global values.
+The globals feature enable users to read global data from your application, for example, the player position. 
+These data become available in VFX Graphs without requiring to bind the values individually at the component level using property binders. 
 
 ![](https://raw.githubusercontent.com/peeweek/net.peeweek.vfxgraph-extras/master/Documentation%7E/Globals.png)
 
-Then, using the **Get Globals node** and the **Include Globals** Block (required for reading these values in a context), you can access the values set by the code. In order to set the values in monobehaviours, simply use the `Shader.SetGlobal...()` API. For example : 
+## Defining Globals
+
+In order to define Global values, you need to create : 
+- A VFX Globals definition asset, that define the data structure 
+  - (can be created from the Asset Create Menu, in the Visual Effect Category)
+- An HLSL include. This include will be referenced in the VFX Globals Definition.
+  - (the include can be generated/updated using the inspector menu)
+
+## Reading Global Values in VFX Graph
+
+![image](https://user-images.githubusercontent.com/4037271/198503109-d194a8fc-8ec6-4623-9581-e7e2986ed7fc.png)
+
+In order to Read these values, you can now use the **Get Globals node**, a node that will ask for the Definition Asset, and display the defined properties accordingly.
+
+**IMPORTANT** In order to sample these values in a context, you will also need to include the generated HLSL include using the **Include Globals** block on any block that will be connected to a GetGlobals. The Include Globals ask for a definition asset.
+
+![image](https://user-images.githubusercontent.com/4037271/198503469-2886bb74-ea0b-4a24-866a-0d39f977bb59.png)
+
+You can include multiple Global definitions, however including the same globals (or globals with same name) will end up in compilation errors.
+
+## Setting Globals Values
+Finally, In order to set the values from CSharp Scripts, simply use the `Shader.SetGlobal...()` API. For example : 
 
 ```csharp
 [ExecuteAlways]
