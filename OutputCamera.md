@@ -39,23 +39,44 @@ See below for camera modes.
 - **Position Mode** the position mode for use as referential in camera space
 - **Near Plane Offset** an offset to the near plane for the particles
 
-## Camera Modes
+## Position Modes
 
-There are four camera Modes available
+There are four camera Modes available in the **Transform Position to Output Camera** block and **Output Camera Position to View** operator dropdown.
 
-### 1 - Normalize
+In all modes the positions are set in an orthogonal referential as follows:
+- X : Camera Right Axis
+- Y : Camera Up Axis
+- Z : Camera Forward Axis
+
+The modes control how X and Y axis scales depending on the screen ratio.
+
+### 1 - Normalize to Viewport
+
+The **Normalize to Viewport** mode scales the axis as follows:
+- X Axis scales from Left (-1.0) to Right (1.0)
+- Y Axis scales from Bottom (-1.0) to Top (1.0)
 
 ![sspos-normalize](https://user-images.githubusercontent.com/4037271/198529921-83785d35-a1b5-42e6-926c-d44f9dfcec4c.gif)
 
 ### 2 - Ratio Correct (Width)
 
+The **Ratio Correct (Width)** mode scales the axis as follows:
+- X Axis scales from Left (-1.0) to Right (1.0)
+- Y Axis scales accordingly to maintain correcgt aspect ratio in coordinates
+
 ![sspos-ratiocorrect-width](https://user-images.githubusercontent.com/4037271/198530049-d226819e-b4e9-43d4-994f-22dade807c82.gif)
 
 ### 3 - Ratio Correct (Height)
 
+The **Ratio Correct (Width)** mode scales the axis as follows:
+- Y Axis scales from Bottom (-1.0) to Top (1.0)
+- X Axis scales accordingly to maintain correcgt aspect ratio in coordinates
+
 ![sspos-ratiocorrect-height](https://user-images.githubusercontent.com/4037271/198530076-7d5db047-1874-451e-91c2-281a1a79f1b7.gif)
 
 ### 4 - Ratio Correct (Auto)
+
+The **Ratio Correct (Auto)** chooses automatically between Ratio Correct Width and Height based on screen ratio, so the shorter axis (between witdth, and height) is chosen.
 
 ![sspos-ratiocorrect-auto](https://user-images.githubusercontent.com/4037271/198530091-1f96e5c3-d692-4e92-8df8-4196ca1119d0.gif)
 
