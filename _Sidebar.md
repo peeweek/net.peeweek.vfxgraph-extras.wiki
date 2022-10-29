@@ -9,6 +9,7 @@
   - [Multiplex Spawn Blocks](MultiplexSpawn)
 - **Other Runtime Features**
   - [Volume Mixer](VolumeMixer)
+  - [Virtual Impacts](VirtualImpacts)
 
 # Editor-only Features
 - [VFX Graph Extension](VFXGraphExtension)
