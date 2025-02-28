@@ -5,7 +5,7 @@ Welcome to the net.peeweek.vfxgraph-extras wiki!
 
 # Runtime Features
 - **Blocks and Features**
-  - [Custom Block](CustomBlock)
+  - [Custom Block](CustomBlock) (Deprecated in 6000.0)
   - [Output Camera Blocks/Operators](OutputCamera)
   - [Globals](Globals)
   - [Multiplex Spawn Blocks](MultiplexSpawn)
